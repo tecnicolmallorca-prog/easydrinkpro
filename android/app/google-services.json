@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1029855996523",
+    "project_id": "easydrink-12af0",
+    "storage_bucket": "easydrink-12af0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029855996523:android:416a2f48b345313def5f2e",
+        "android_client_info": {
+          "package_name": "com.example.easydrink_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ27RKS_oBkr6GiUcprITf0tmRHWGdZqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
